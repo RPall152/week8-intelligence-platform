@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# SQLite Databases
+*.db
+
+# Data files (if you don’t want to upload CSVs)
+DATA/*.csv
+DATA/users.txt
+
+# OS
+.DS_Store
+Thumbs.db
